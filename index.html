@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MDS.creativo | Joyería Artesanal</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', Arial, sans-serif;
+            background: #f9f4f6;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #f2c1d1, #f7e7ec);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .logo-container img {
+            width: 55px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            color: #7a2e4a;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+
+        /* SECCIONES */
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .intro {
+            text-align: center;
+        }
+
+        .intro p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.1rem;
+        }
+
+        /* PRODUCTOS */
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card h3 {
+            margin: 15px 10px 5px;
+            font-size: 1.1rem;
+            color: #7a2e4a;
+        }
+
+        .card p {
+            font-size: 0.9rem;
+            padding: 0 20px;
+            margin-bottom: 8px;
+        }
+
+        .precio {
+            font-weight: bold;
+            color: #d14c7b;
+            font-size: 1.1rem;
+            margin: 10px 0;
+        }
+
+        button {
+            background: #7a2e4a;
+            color: #fff;
+            border: none;
+            padding: 10px 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        button:hover {
+            background: #5e2038;
+            transform: scale(1.05);
+        }
+
+        /* PRODUCTO DESTACADO */
+        .destacado {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* CONFIANZA */
+        .confianza {
+            background: #f2c1d1;
+            border-radius: 20px;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .confianza h2 {
+            color: #7a2e4a;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #7a2e4a;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="img/WhatsApp Image 2026-02-08 at 5.52.41 PM.jpeg" alt="Logo MDS Creativo">
+            <h1>MDS.creativo</h1>
+        </div>
+        <p>Joyería artesanal hecha con amor y arcilla</p>
+    </header>
+
+    <section class="intro">
+        <h2>Sobre nosotros</h2>
+        <p>
+            En <strong>MDS.creativo</strong> creamos accesorios de joyería hechos a mano con arcilla,
+            cuidando cada detalle para ofrecer piezas únicas, ligeras y llenas de personalidad.
+        </p>
+    </section>
+
+    <section>
+        <h2 style="text-align:center;">Nuestros productos</h2>
+
+        <div class="productos">
+            <div class="card">
+                <img src="img//b9215b64-bc11-4b7a-95ed-e0e87d12f790.jpg" alt="Aretes Lazo Rosa">
+                <h3>Aretes Lazo Rosa</h3>
+                <p>Diseño delicado y femenino, ideal para cualquier ocasión.</p>
+                <div class="precio">$4.00</div>
+                <button>Comprar</button>
+            </div>
+
+            <div class="card">
+                <img src="img/ef7082a4-01d0-4ef4-a607-daef676e232d.jpg" alt="Aretes Abejita">
+                <h3>Aretes Abejita</h3>
+                <p>Aretes divertidos y únicos, hechos completamente a mano.</p>
+                <div class="precio">$3.50</div>
+                <button>Comprar</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="destacado">
+        <div class="card">
+            <img src="img/d79fce5e-d8b3-4252-85c0-e5398f0bed21.jpg" alt="Aretes Leonardo da Vinci">
+            <h3>Aretes Leonardo da Vinci</h3>
+            <p>Para los amantes del arte, una pieza única y especial.</p>
+            <div class="precio">$4.00</div>
+            <button>Comprar</button>
+        </div>
+    </section>
+
+    <section class="confianza">
+        <h2>¿Por qué confiar en nosotros?</h2>
+        <p>
+            La calidad se nota, la confianza se siente.
+            Cada joya está hecha a mano con dedicación, utilizando materiales de calidad
+            y diseños originales que reflejan creatividad y amor por el detalle.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 MDS.creativo | Joyería artesanal</p>
+    </footer>
+
+    <script>
+    const botonesComprar = document.querySelectorAll("button");
+
+    botonesComprar.forEach(boton => {
+        boton.addEventListener("click", () => {
+            const card = boton.closest(".card");
+            const nombre = card.querySelector("h3").textContent;
+            const precio = card.querySelector(".precio").textContent;
+
+            const telefono = "50300000000"; // 👈 cambia por TU número
+            const mensaje = `Hola 💜 me interesa el producto:\n\n✨ ${nombre}\n💰 Precio: ${precio}`;
+
+            const url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+
+            window.open(url, "_blank");
+        });
+    });
+</script>
+
+</body>
+
+</html>
